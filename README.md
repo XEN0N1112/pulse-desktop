@@ -8,7 +8,7 @@ Pulse объединяет управление воспроизведением
 
 ## Установка
 
-[Скачать Pulse для Windows (x64)](https://github.com/XEN0N1112/pulse-desktop/releases/download/v0.1.7/Pulse-Setup.exe) · [Все версии и изменения](https://github.com/XEN0N1112/pulse-desktop/releases)
+[Скачать Pulse для Windows (x64)](https://github.com/XEN0N1112/pulse-desktop/releases/download/v0.1.8/Pulse-Setup.exe) · [Все версии и изменения](https://github.com/XEN0N1112/pulse-desktop/releases)
 
 1. Скачайте `Pulse-Setup.exe` из релиза.
 2. Запустите установщик и подтвердите установку для текущего пользователя.
